@@ -8,7 +8,8 @@
     "max_correction_shift_m": 1.2697382016437355,
     "app_version": "0.3.1",
     "device": "INFINIX Infinix X676C",
-    "android": "12"
+    "android": "12",
+    "raw_dead_reckoning_drift_m": 105.52898859868164
   },
   "lyubo": {
     "duration_s": 52.930331454,

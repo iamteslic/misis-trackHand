@@ -1,0 +1,35 @@
+{
+  "loh": {
+    "duration_s": 37.707779266,
+    "raw_samples": 4151,
+    "trajectory_samples": 3992,
+    "measured_rate_hz": 106.10003401213423,
+    "rest_segments": 12,
+    "max_correction_shift_m": 1.2697382016437355,
+    "app_version": "0.3.1",
+    "device": "INFINIX Infinix X676C",
+    "android": "12"
+  },
+  "lyubo": {
+    "duration_s": 52.930331454,
+    "raw_samples": 5762,
+    "trajectory_samples": 5603,
+    "measured_rate_hz": 106.2968546173648,
+    "rest_segments": 17,
+    "max_correction_shift_m": 1.2228577593685255,
+    "app_version": "0.3.1",
+    "device": "INFINIX Infinix X676C",
+    "android": "12"
+  },
+  "ov": {
+    "duration_s": 29.016561014,
+    "raw_samples": 3231,
+    "trajectory_samples": 3072,
+    "measured_rate_hz": 105.91363960696907,
+    "rest_segments": 10,
+    "max_correction_shift_m": 1.1368475061485606,
+    "app_version": "0.3.1",
+    "device": "INFINIX Infinix X676C",
+    "android": "12"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "appVersion": "0.3.1",
+  "package": "ru.iamteslic.handtrack",
+  "device": "INFINIX Infinix X676C",
+  "android": "12",
+  "sdk": 31,
+  "sessionStartedMs": 1795367749615,
+  "durationS": 9.837196317,
+  "rawSamples": 1201,
+  "trajectorySamples": 1042,
+  "requestedRateHz": 100,
+  "measuredRateHz": 105.61536510505363,
+  "gyroBiasRad": [
+    1.1171875521540642E-4,
+    1.1429688893258572E-4,
+    0.0011498437525006011
+  ],
+  "gyroCalibrationStd": 0.006397327473874605,
+  "algorithm": "EKF orientation + gravity removal + ZUPT + rest-segment bias correction + trapezoid integration",
+  "units": "acc m\/s^2, gyro rad\/s, position m",
+  "smoothingWindow": 21,
+  "restSegmentCorrections": 2,
+  "restCorrectionMaxMps": 0.03973334141797289,
+  "restCorrectionMaxShiftM": 0.16123753763689072,
+  "restCorrections": [
+    {
+      "start": 109,
+      "end": 332,
+      "durationS": 2.116747333,
+      "correction": [
+        0.019275198301569627,
+        0.0011312295208874127,
+        -0.026801594389897106
+      ],
+      "shiftM": 0.07367316318816834
+    },
+    {
+      "start": 529,
+      "end": 799,
+      "durationS": 2.5608829980000003,
+      "correction": [
+        -0.0036033872361868036,
+        0.038149770593601154,
+        -0.010504714385402906
+      ],
+      "shiftM": 0.16123753763689072
+    }
+  ],
+  "accelCalibration": {
+    "dateMillis": 1795363106227,
+    "device": "INFINIX Infinix X676C",
+    "sensorName": "lsm6dsm_acc",
+    "poses": 6,
+    "residual": 0.04973969327496959,
+    "quality": "acceptable",
+    "matrix": [
+      1.0089849398768278,
+      -0.009747627635598112,
+      -0.00580713377459983,
+      0.013180548176710435,
+      1.0086351691993352,
+      0.016033204348491592,
+      -0.0018065391909064439,
+      -0.0015058912208724966,
+      1.0077211827539057
+    ],
+    "bias": [
+      -0.013612726000767359,
+      -0.07528217823179471,
+      -0.03225490046736824
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+2026-11-22 20:15:49.615 INFO/AppLog: ---- начало сессии ----
+2026-11-22 20:15:49.616 INFO/SensorEngine: start: acc=lsm6dsm_acc, gyro=lsm6dsm_gyro, periodUs=10000
+2026-11-22 20:15:49.738 DEBUG/SensorEngine: rate=0.00 Гц, raw=1, traj=0, rest=false, accelGate=false
+2026-11-22 20:15:51.241 INFO/Calibration: готово: samples=160, bias=(1.1171875521540642E-4, 1.1429688893258572E-4, 0.0011498437525006011) рад/с, std=0.006397327473874605
+2026-11-22 20:15:51.242 DEBUG/SensorEngine: первый отсчёт: p=Vec3(x=0.0, y=0.0, z=0.0), q=Quaternion(w=0.9999456729726185, x=0.010337932086461239, y=-0.0013335060368412266, z=-5.01624889038061E-6)
+2026-11-22 20:15:54.745 DEBUG/SensorEngine: rate=105.76 Гц, raw=530, traj=371, rest=true, accelGate=false
+2026-11-22 20:15:59.750 DEBUG/SensorEngine: rate=105.82 Гц, raw=1059, traj=900, rest=true, accelGate=false
+2026-11-22 20:16:01.086 INFO/SensorEngine: stop: raw=1201, trajectory=1042
+2026-11-22 20:16:01.091 INFO/Correction: коррекция по остановкам: segments=2, max|a|=0.0397 м/с², max shift=0.161 м, final shift=0.161 м
+2026-11-22 20:16:01.092 DEBUG/Correction: segment 109..332: correction=(0.0193, 0.0011, -0.0268) м/с², shift=0.074 м
+2026-11-22 20:16:01.092 DEBUG/Correction: segment 529..799: correction=(-0.0036, 0.0381, -0.0105) м/с², shift=0.161 м
+2026-11-22 20:16:01.092 INFO/SensorEngine: saving session...

@@ -1,0 +1,84 @@
+{
+  "appVersion": "0.3.1",
+  "package": "ru.iamteslic.handtrack",
+  "device": "INFINIX Infinix X676C",
+  "android": "12",
+  "sdk": 31,
+  "sessionStartedMs": 1795969183090,
+  "durationS": 14.128830849,
+  "rawSamples": 1655,
+  "trajectorySamples": 1496,
+  "requestedRateHz": 100,
+  "measuredRateHz": 104.89572557181076,
+  "gyroBiasRad": [
+    -9.281250240746885E-5,
+    -4.838281136471778E-4,
+    -5.121874972246587E-4
+  ],
+  "gyroCalibrationStd": 0.0022283109720342494,
+  "algorithm": "EKF orientation + gravity removal + ZUPT + rest-segment bias correction + trapezoid integration",
+  "units": "acc m\/s^2, gyro rad\/s, position m",
+  "smoothingWindow": 21,
+  "restSegmentCorrections": 3,
+  "restCorrectionMaxMps": 0.24651054095922142,
+  "restCorrectionMaxShiftM": 0.45219075160222094,
+  "restCorrections": [
+    {
+      "start": 284,
+      "end": 293,
+      "durationS": 0.09450679899999992,
+      "correction": [
+        -7.115300846895818E-4,
+        -0.034345852961877685,
+        -0.07633418312309956
+      ],
+      "shiftM": 3.3831103403773546E-4
+    },
+    {
+      "start": 317,
+      "end": 537,
+      "durationS": 2.0886074339999996,
+      "correction": [
+        0.11746353886775253,
+        0.20819843136873473,
+        -0.060192831934294644
+      ],
+      "shiftM": 0.4332493523131036
+    },
+    {
+      "start": 711,
+      "end": 1058,
+      "durationS": 3.288854616,
+      "correction": [
+        0.04063182884366588,
+        -0.08497659911549918,
+        -0.012237816186893596
+      ],
+      "shiftM": 0.45219075160222094
+    }
+  ],
+  "accelCalibration": {
+    "dateMillis": 1795363106227,
+    "device": "INFINIX Infinix X676C",
+    "sensorName": "lsm6dsm_acc",
+    "poses": 6,
+    "residual": 0.04973969327496959,
+    "quality": "acceptable",
+    "matrix": [
+      1.0089849398768278,
+      -0.009747627635598112,
+      -0.00580713377459983,
+      0.013180548176710435,
+      1.0086351691993352,
+      0.016033204348491592,
+      -0.0018065391909064439,
+      -0.0015058912208724966,
+      1.0077211827539057
+    ],
+    "bias": [
+      -0.013612726000767359,
+      -0.07528217823179471,
+      -0.03225490046736824
+    ]
+  }
+}
